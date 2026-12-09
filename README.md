@@ -4,6 +4,8 @@ A [Kimai](https://www.kimai.org) plugin that shows times and durations with seco
 
 - the running timer as `HH:MM:SS` (`00:05:23` instead of `0:05`), refreshed every second: the stop button in the
   toolbar, the browser title and the rows of running entries in the lists;
+- the browser tab's icon shows the running timer (Kimai's red square) as soon as a page opens, not after up to 10
+  seconds;
 - the begin and end of entries as `17:13:27` instead of `17:13` (`5:13:27 PM` in 12-hour locales), wherever Kimai
   shows a time: lists, reports, HTML and PDF exports;
 - durations as `00:59:00` instead of `0:59` wherever Kimai renders them on the server: lists, totals, reports,

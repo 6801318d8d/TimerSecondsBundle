@@ -67,6 +67,12 @@ final class TimerSecondsSubscriber implements EventSubscriberInterface
             };
             tick();
             setInterval(tick, 1000);
+
+            // Kimai draws the "running" favicon (red square) only every 10 seconds, so a new tab showed the plain
+            // logo until then: draw it once at load; Kimai's own 10-second refresh keeps it up to date afterwards
+            if (updateTitle && typeof records._changeFavicon === 'function') {
+                records._changeFavicon(document.querySelector('[data-since]:not([data-since=""])') !== null);
+            }
         });
 
         // a form saved with the begin Kimai prefilled (date and time as rendered): tell the server, which then starts
