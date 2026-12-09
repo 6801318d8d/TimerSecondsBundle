@@ -84,6 +84,8 @@ browser console shows an error, or Kimai shows an error page; remove the plugin 
 
 ## Changes
 
+- 2.1.2: listed among the installed plugins (System > Plugins, `bin/console kimai:plugins`, `/api/plugins`):
+  Kimai loaded it but did not list it.
 - 2.1.1: the browser tab's icon shows the running timer as soon as a page opens, not after up to 10 seconds.
 - 2.1.0: a timer started from the "Start" form begins when you click Save, to the second.
 - 2.0.0: times as `HH:mm:ss` and durations as `HH:MM:SS` everywhere, seconds of new entries kept.
